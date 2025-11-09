@@ -1,0 +1,108 @@
+
+$netflix-red: #e50914;
+$text-color: #ffffff;
+$input-bg: rgba(0, 0, 0, 0.5);
+$overlay-color: rgba(0, 0, 0, 0.4);
+
+
+.netflix-hero-section {
+
+    background-image: url('../../assets/images/header-image.png');
+
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    color: $text-color;
+    text-align: center;
+
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: $overlay-color;
+        z-index: 1;
+    }
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.netflix-logo {
+    height: 45px;
+}
+
+.sign-in-button {
+    background-color: $netflix-red;
+    color: $text-color;
+    padding: 7px 17px;
+    border: none;
+    border-radius: 3px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+.content-wrapper {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    padding: 0 5%;
+
+    h1 {
+        font-size: 3.5rem;
+        font-weight: 900;
+    }
+
+    h3 {
+        font-size: 1.6rem;
+        margin: 0.5rem 0 1.5rem;
+    }
+}
+
+.input-group {
+    display: flex;
+    max-width: 700px;
+    width: 100%;
+}
+
+.email-input {
+    flex-grow: 1;
+    padding: 15px 10px;
+    font-size: 1rem;
+    border: 1px solid #8c8c8c;
+    border-radius: 2px 0 0 2px;
+    background-color: $input-bg;
+    color: $text-color;
+}
+
+.get-started-button {
+    background-color: $netflix-red;
+    color: $text-color;
+    padding: 0 30px;
+    font-size: 1.6rem;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 2px 2px 0;
+}
